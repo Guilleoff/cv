@@ -1,26 +1,18 @@
-# Guillermo Omar Ferreyra — sitio profesional trilingüe
+# Guillermo Omar Ferreyra — CV académico web
 
-Edición verde bosque y dorado, diseñada como una secuencia de **paneles de pantalla completa** con desplazamiento vertical suave, cuidando la lectura completa en celulares.
+Edición noviembre de 2026. Reinstala el diseño verde y dorado con tarjetas de investigación interactivas.
 
-## Archivos
-
-- `index.html`: sitio estático autocontenido (HTML + estilos + JavaScript + textos en ES / EN / 日本語).
+- `index.html`: página autónoma en español, inglés y japonés; estilos y código incluidos.
 - `CV_Guillermo_Omar_Ferreyra_2026.pdf`: CV académico descargable.
-- `README.md`: instrucciones.
 
-## Contenido
+## Publicación
 
-Se recupera la presentación extensa anterior: perfil, cinco investigaciones, producción académica cronológica, seis materias, cuatro tutorías de TIF, trayectoria, proyectos actuales y contacto. Se mantiene el acceso a la agenda clínica y se retira el sello «GF» de la cabecera.
+En https://github.com/Guilleoff/cv elegir Add file → Upload files y reemplazar los archivos homónimos. Confirmar en Commit changes. URL: https://guilleoff.github.io/cv/
 
-Los paneles tienen al menos la altura visible de la pantalla. Cuando una sección necesita más espacio (por ejemplo, la lista completa de congresos en un teléfono), se expande verticalmente para que ningún texto quede cortado. La navegación tiene anclajes y desplazamiento suave; el desplazamiento respeta accesibilidad y movimiento reducido.
+## Investigación
 
-## Publicar en GitHub Pages
+Cada tarjeta abre una ventana con productos vinculados; las entradas que tienen enlace dirigen a la fuente original (UBA, UNT, RIL, UADE, APAL, Perfil). El programa de APSA 2026 se enlaza como fuente de consulta del congreso, **sin atribuir una coautoría no corroborada** en ese programa.
 
-1. Entrar a https://github.com/Guilleoff/cv
-2. Reemplazar `index.html` y `CV_Guillermo_Omar_Ferreyra_2026.pdf` con los archivos incluidos aquí. Podés actualizar `README.md` también.
-3. Confirmar los cambios (Commit changes).
-4. Abrir https://guilleoff.github.io/cv/ y, si es necesario, recargar sin caché (Ctrl+Shift+R).
+El perfil indica actividad clínica y docencia desde 2016, a solicitud del titular. Los cargos institucionales conservan sus fechas documentadas.
 
-La agenda clínica enlaza a https://calendar.app.google/ofa1dhA9fRYjC2UP6.
-
-El sitio no incluye declaraciones sobre inteligencia artificial ni comentarios editoriales de verificación. El PDF no ha cambiado respecto de la última edición académica revisada.
+La web no contiene datos clínicos de pacientes. No subir materiales reservados o identificatorios.

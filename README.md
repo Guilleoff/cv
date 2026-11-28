@@ -16,3 +16,7 @@ Cada tarjeta abre una ventana con productos vinculados; las entradas que tienen 
 El perfil indica actividad clínica y docencia desde 2016, a solicitud del titular. Los cargos institucionales conservan sus fechas documentadas.
 
 La web no contiene datos clínicos de pacientes. No subir materiales reservados o identificatorios.
+
+## Ajuste de la entrevista (28/11/2026)
+
+La entrevista de Perfil Multimedia ya no tiene una sección independiente al final de la página. Para verla, se abre **Investigación → Apuestas online, videojuegos y adolescencias** y se selecciona el reproductor en la ventana de productos. Se conserva un enlace a YouTube como alternativa. El video deja de reproducirse al cerrar la ventana. No se modificó el PDF.
